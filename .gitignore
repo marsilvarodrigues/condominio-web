@@ -44,3 +44,9 @@ build/
 /frontend/react/node_modules/
 /frontend/react/playwright-report/
 /frontend/react/test-results/
+
+### IDE / local tooling ###
+.idea/
+.claude/settings.local.json
+.claude/skills/superpowers/
+.claude/skills/trailofbits/
